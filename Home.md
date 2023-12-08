@@ -1,4 +1,4 @@
-Welcome to the miramgul wiki!![miramgul](blob:https://web.whatsapp.com/95c48836-b979-463c-bc02-f2ba264cc0db)
+Welcome to the miramgul wiki!
 
  
 
